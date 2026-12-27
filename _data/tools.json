@@ -1932,6 +1932,14 @@
     "featured": false
   },
   {
+    "name": "Hosting check for TYPO3 and Shopware 6",
+    "url": "https://eonfoundry.dev/en/tools/hosting-check",
+    "description": "Compare your PHP version, database and memory limit with the published requirements of TYPO3 12 to 14 and Shopware 6.5 to 6.7.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
